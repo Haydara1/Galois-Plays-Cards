@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "CardsSimulator.Console/1.0.0": {
+        "dependencies": {
+          "CardsSimulator.Logic": "1.0.0"
+        },
+        "runtime": {
+          "CardsSimulator.Console.dll": {}
+        }
+      },
+      "CardsSimulator.Logic/1.0.0": {
+        "runtime": {
+          "CardsSimulator.Logic.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "CardsSimulator.Console/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "CardsSimulator.Logic/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
