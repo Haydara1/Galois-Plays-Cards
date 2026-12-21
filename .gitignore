@@ -16,3 +16,8 @@
 # Datasource local storage ignored files
 /dataSources/
 /dataSources.local.xml
+
+# Card simulator:
+/CardsSimulator/.idea
+/CardsSimulator/CardsSimulator.Logic/bin
+/CardsSimulator/CardsSimulator.Logic/obj
