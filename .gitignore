@@ -21,3 +21,35 @@
 /CardsSimulator/.idea
 /CardsSimulator/CardsSimulator.Logic/bin
 /CardsSimulator/CardsSimulator.Logic/obj
+# macOS
+.DS_Store
+
+# .NET generated files
+[Bb]in/
+[Oo]bj/
+
+# IDE files
+.idea/
+.vs/
+*.csproj.user
+*.suo
+*.user
+
+# Unity generated directories
+**/CardsSimulator.Unity/[Ll]ibrary/
+**/CardsSimulator.Unity/[Tt]emp/
+**/CardsSimulator.Unity/[Oo]bj/
+**/CardsSimulator.Unity/[Bb]uild/
+**/CardsSimulator.Unity/[Bb]uilds/
+**/CardsSimulator.Unity/[Ll]ogs/
+**/CardsSimulator.Unity/[Uu]ser[Ss]ettings/
+**/CardsSimulator.Unity/[Mm]emoryCaptures/
+
+# Unity generated IDE files
+**/CardsSimulator.Unity/*.csproj
+**/CardsSimulator.Unity/*.sln
+**/CardsSimulator.Unity/*.slnx
+
+# Crash reports
+sysinfo.txt
+
